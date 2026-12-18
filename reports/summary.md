@@ -1,6 +1,6 @@
 # PS5 13.60 automated research summary
 
-Generated: 2026-12-18T15:14:38.301649+00:00
+Generated: 2026-12-18T19:49:14.669781+00:00
 
 ## Latest baseline run
 
